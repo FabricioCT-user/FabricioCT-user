@@ -1,8 +1,8 @@
 # Hola, soy Fabricio
 
-> *AI & Robotics Engineering student at UPV · Linux + Hyprland user building software and workflows with AI agents.*
+> *Artificial Intelligence student at UPV · EndeavourOS + Hyprland user building software and workflows with AI agents.*
 
-Soy estudiante de 2.º curso del **Grado en Ingeniería de Inteligencia Artificial y Robótica (GIAR)** en la **Universitat Politècnica de València (UPV)**. Uso **Linux + Hyprland** en mi día a día y construyo proyectos de software, herramientas locales y flujos de trabajo coordinados con **agentes de IA**.
+Soy estudiante de 2.º curso del **Grado en Inteligencia Artificial (GIAR)** en la **Universitat Politècnica de València (UPV)**. Uso **EndeavourOS (Arch Linux) + Hyprland** en mi día a día y construyo proyectos de software, herramientas locales y flujos de trabajo coordinados con **agentes de IA**.
 
 ---
 
@@ -42,6 +42,7 @@ Tecnologías utilizadas en los repositorios anteriores:
 
 **Entorno y herramientas**
 
+![EndeavourOS](https://img.shields.io/badge/EndeavourOS-7F3FBF?style=flat-square&logo=endeavouros&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -55,9 +56,9 @@ Tecnologías utilizadas en los repositorios anteriores:
 
 ## Ahora mismo
 
-- Cursando 2.º del **Grado en Ingeniería de IA y Robótica (GIAR)** en la UPV.
+- Cursando 2.º del **Grado en Inteligencia Artificial (GIAR)** en la UPV.
 - Analizando datos abiertos de València con pandas y scikit-learn ([València en datos](https://github.com/FabricioCT-user/valencia-en-datos)).
-- Refinando flujos de trabajo y coordinación multi-IA con **agentes** en Linux + Hyprland (**Claude Central**).
+- Refinando flujos de trabajo y coordinación multi-IA con **agentes** en EndeavourOS + Hyprland (**Claude Central**).
 - Profundizando en fundamentos de inteligencia artificial, machine learning y análisis de datos abiertos.
 
 ---
