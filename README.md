@@ -14,7 +14,7 @@ Soy estudiante de 2.º curso del **Grado en Ingeniería de Inteligencia Artifici
 | **[Claude Central](https://github.com/BauDahn/claude-central)** *(coautor)* | Coordinador por voz y orquestador multi-IA para Linux + Hyprland con TTS/STT locales, log compartido, visor en vivo y trabajo multi-máquina. | Python, Bash, PyQt6, Kokoro, faster-whisper, uv, Hyprland, pytest |
 | **[Cala Match](https://github.com/BauDahn/junction)** *(Junction 2026)* | Plataforma de *deal-flow* para eventos (Slush 2026) sobre el grafo de conocimiento de Cala, con canonizador de consultas, caché compartida y asistente de voz/texto. | Python, FastAPI, Google Gemini, Aiven Valkey, Expo (React Native + TypeScript), uv, pytest |
 | **Valencia en datos** *(en desarrollo — `TODO: añadir enlace al repo`)* | Análisis y visualización de datos abiertos de Valencia. | `TODO: confirmar stack al publicar` |
-| **monitor-pc** *(`TODO: añadir enlace al repo si se publica`)* | Monitor CLI de sistema (CPU, RAM, disco, batería, temperaturas y GPU NVIDIA opcional) con salida en tabla, JSON y modo `--watch`, hecho para probar flujos con subagentes. | Python, psutil, pytest |
+| **monitor-pc** *(`TODO: añadir enlace al repo si se publica`)* | Monitor CLI de sistema (CPU, RAM, disco, batería, temperaturas y GPU NVIDIA opcional) con salida en tabla, JSON y modo `--watch`, hecho para probar flujos con subagentes. | Python, unittest, GitHub Actions |
 
 ---
 
@@ -63,7 +63,7 @@ Tecnologías utilizadas en los repositorios anteriores:
 ## Enlaces
 
 - **GitHub:** [github.com/FabricioCT-user](https://github.com/FabricioCT-user)
-- **LinkedIn:** `TODO: añadir enlace a tu perfil de LinkedIn`
+- **LinkedIn:** [linkedin.com/in/fabricioct](https://www.linkedin.com/in/fabricioct)
 
 <!--
 Opcional: tarjeta única de estadísticas de GitHub (descomentar solo si quieres mostrarla; depende de un servicio externo).
