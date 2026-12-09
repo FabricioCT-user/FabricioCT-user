@@ -1,0 +1,74 @@
+# Hola, soy Fabricio
+
+> *AI & Robotics Engineering student at UPV · Linux + Hyprland user building software and workflows with AI agents.*
+
+Soy estudiante de 2.º curso del **Grado en Ingeniería de Inteligencia Artificial y Robótica (GIAR)** en la **Universitat Politècnica de València (UPV)**. Uso **Linux + Hyprland** en mi día a día y construyo proyectos de software, herramientas locales y flujos de trabajo coordinados con **agentes de IA**.
+
+---
+
+## Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| **[Tarareo](https://github.com/FabricioCT-user/tarareo)** · [demo](https://fabricioct-user.github.io/tarareo/) | Reproductor local de música y video (PWA y app de escritorio Linux) con lectores propios de metadatos, letras sincronizadas y sin telemetría. | JavaScript, IndexedDB, PWA, Electron, `node:test`, GitHub Actions |
+| **[Claude Central](https://github.com/BauDahn/claude-central)** *(coautor)* | Coordinador por voz y orquestador multi-IA para Linux + Hyprland con TTS/STT locales, log compartido, visor en vivo y trabajo multi-máquina. | Python, Bash, PyQt6, Kokoro, faster-whisper, uv, Hyprland, pytest |
+| **[Cala Match](https://github.com/BauDahn/junction)** *(Junction 2026)* | Plataforma de *deal-flow* para eventos (Slush 2026) sobre el grafo de conocimiento de Cala, con canonizador de consultas, caché compartida y asistente de voz/texto. | Python, FastAPI, Google Gemini, Aiven Valkey, Expo (React Native + TypeScript), uv, pytest |
+| **Valencia en datos** *(en desarrollo — `TODO: añadir enlace al repo`)* | Análisis y visualización de datos abiertos de Valencia. | `TODO: confirmar stack al publicar` |
+| **monitor-pc** *(`TODO: añadir enlace al repo si se publica`)* | Monitor CLI de sistema (CPU, RAM, disco, batería, temperaturas y GPU NVIDIA opcional) con salida en tabla, JSON y modo `--watch`, hecho para probar flujos con subagentes. | Python, psutil, pytest |
+
+---
+
+## Tecnologías
+
+Tecnologías utilizadas en los repositorios anteriores:
+
+**Lenguajes**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+**Frameworks y librerías**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Valkey](https://img.shields.io/badge/Valkey-2E4374?style=flat-square&logo=valkey&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+**Entorno y herramientas**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+---
+
+## Ahora mismo
+
+- Cursando 2.º del **Grado en Ingeniería de IA y Robótica (GIAR)** en la UPV.
+- Construyendo **Valencia en datos** *(en desarrollo)*.
+- Refinando flujos de trabajo y coordinación multi-IA con **agentes** en Linux + Hyprland (**Claude Central**).
+- Profundizando en fundamentos de inteligencia artificial, machine learning y análisis de datos abiertos.
+
+---
+
+## Enlaces
+
+- **GitHub:** [github.com/FabricioCT-user](https://github.com/FabricioCT-user)
+- **LinkedIn:** `TODO: añadir enlace a tu perfil de LinkedIn`
+
+<!--
+Opcional: tarjeta única de estadísticas de GitHub (descomentar solo si quieres mostrarla; depende de un servicio externo).
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=FabricioCT-user&show_icons=true&hide_border=true&bg_color=00000000" alt="Estadísticas de GitHub de FabricioCT-user">
+</p>
+-->
