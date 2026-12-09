@@ -13,8 +13,8 @@ Soy estudiante de 2.º curso del **Grado en Ingeniería de Inteligencia Artifici
 | **[Tarareo](https://github.com/FabricioCT-user/tarareo)** · [demo](https://fabricioct-user.github.io/tarareo/) | Reproductor local de música y video (PWA y app de escritorio Linux) con lectores propios de metadatos, letras sincronizadas y sin telemetría. | JavaScript, IndexedDB, PWA, Electron, `node:test`, GitHub Actions |
 | **[Claude Central](https://github.com/BauDahn/claude-central)** *(coautor)* | Coordinador por voz y orquestador multi-IA para Linux + Hyprland con TTS/STT locales, log compartido, visor en vivo y trabajo multi-máquina. | Python, Bash, PyQt6, Kokoro, faster-whisper, uv, Hyprland, pytest |
 | **[Cala Match](https://github.com/BauDahn/junction)** *(Junction 2026)* | Plataforma de *deal-flow* para eventos (Slush 2026) sobre el grafo de conocimiento de Cala, con canonizador de consultas, caché compartida y asistente de voz/texto. | Python, FastAPI, Google Gemini, Aiven Valkey, Expo (React Native + TypeScript), uv, pytest |
-| **Valencia en datos** *(en desarrollo — `TODO: añadir enlace al repo`)* | Análisis y visualización de datos abiertos de Valencia. | `TODO: confirmar stack al publicar` |
-| **monitor-pc** *(`TODO: añadir enlace al repo si se publica`)* | Monitor CLI de sistema (CPU, RAM, disco, batería, temperaturas y GPU NVIDIA opcional) con salida en tabla, JSON y modo `--watch`, hecho para probar flujos con subagentes. | Python, unittest, GitHub Actions |
+| **[València en datos](https://github.com/FabricioCT-user/valencia-en-datos)** · [demo](https://fabricioct-user.github.io/valencia-en-datos/) | Siniestros de tráfico en València 2022-2025: análisis de datos abiertos y un modelo que predice si un siniestro tendrá heridos (ROC-AUC 0,85). | Python, pandas, scikit-learn, Chart.js, GitHub Pages |
+| **[monitor-pc](https://github.com/FabricioCT-user/monitor-pc)** | Monitor CLI de sistema (CPU, RAM, disco, batería, temperaturas y GPU NVIDIA opcional) con salida en tabla, JSON y modo `--watch`, hecho para probar flujos con subagentes. | Python, unittest, GitHub Actions |
 
 ---
 
@@ -47,6 +47,8 @@ Tecnologías utilizadas en los repositorios anteriores:
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
@@ -54,7 +56,7 @@ Tecnologías utilizadas en los repositorios anteriores:
 ## Ahora mismo
 
 - Cursando 2.º del **Grado en Ingeniería de IA y Robótica (GIAR)** en la UPV.
-- Construyendo **Valencia en datos** *(en desarrollo)*.
+- Analizando datos abiertos de València con pandas y scikit-learn ([València en datos](https://github.com/FabricioCT-user/valencia-en-datos)).
 - Refinando flujos de trabajo y coordinación multi-IA con **agentes** en Linux + Hyprland (**Claude Central**).
 - Profundizando en fundamentos de inteligencia artificial, machine learning y análisis de datos abiertos.
 
