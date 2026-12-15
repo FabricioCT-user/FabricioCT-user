@@ -10,6 +10,7 @@ Soy estudiante de 2.º curso del **Grado en Inteligencia Artificial (GIAR)** en 
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| **[Farolero](https://github.com/FabricioCT-user/farolero)** · [jugar](https://fabricioct-user.github.io/farolero/) | Juego original y una red neuronal que aprende a jugarlo con Double DQN, escrita desde cero en NumPy. En la web puedes jugar, batirte en duelo con ella y ver qué piensa. | Python, NumPy, JavaScript, WebGL2, Web Audio, pytest, GitHub Actions |
 | **[Tarareo](https://github.com/FabricioCT-user/tarareo)** · [demo](https://fabricioct-user.github.io/tarareo/) | Reproductor local de música y video (PWA y app de escritorio Linux) con lectores propios de metadatos, letras sincronizadas y sin telemetría. | JavaScript, IndexedDB, PWA, Electron, `node:test`, GitHub Actions |
 | **[Claude Central](https://github.com/BauDahn/claude-central)** *(coautor)* | Coordinador por voz y orquestador multi-IA para Linux + Hyprland con TTS/STT locales, log compartido, visor en vivo y trabajo multi-máquina. | Python, Bash, PyQt6, Kokoro, faster-whisper, uv, Hyprland, pytest |
 | **[Cala Match](https://github.com/BauDahn/junction)** *(Junction 2026)* | Plataforma de *deal-flow* para eventos (Slush 2026) sobre el grafo de conocimiento de Cala, con canonizador de consultas, caché compartida y asistente de voz/texto. | Python, FastAPI, Google Gemini, Aiven Valkey, Expo (React Native + TypeScript), uv, pytest |
@@ -48,6 +49,7 @@ Tecnologías utilizadas en los repositorios anteriores:
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
